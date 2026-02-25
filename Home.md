@@ -6,3 +6,4 @@ Welcome to the project wiki.
 
 - [[Multi-Task GNN (Issue #2)]]: GATMultiTaskModel — location + defect size classification
 - [[Benchmark Suite (Issue #5)]]: 再現可能ベンチマーク — 固定 seed/split/metric 評価 + サンプルデータセット
+- [[Benchmark Results]]: 既存 Best Runs 比較結果 — 7 run の標準メトリクス比較と知見
