@@ -1,12 +1,24 @@
-# CFRP Defect Localization GNN — Wiki
+# CFRP GNN 欠陥位置推定 - Wiki
 
-Welcome to the project wiki.
+Graph Neural Network による CFRP 欠陥位置推定のトレーニングフレームワークです。
 
-## Pages
+---
 
-- [[実運用ロードマップ（ミクロ欠陥×GNN-MultiTask）]]: 実運用を目指した開発計画（North Star・マイルストーン・タスク分割）
-- [[Multi-Task GNN (Issue #2)]]: GATMultiTaskModel — location + defect size classification
-- [[Multi-Task Training Script (Issue #2)]]: train_multitask.py — multi-task 学習 + 推論スクリプト
-- [[Benchmark Suite (Issue #5)]]: 再現可能ベンチマーク — 固定 seed/split/metric 評価 + サンプルデータセット
-- [[Benchmark Results]]: 既存 Best Runs 比較結果 — 7 run の標準メトリクス比較と知見
-- [[HPO Optuna (Issue #4)]]: Optuna HPO + Fine-tuning 戦略自動比較
+## クイックリンク
+
+- [README](../README.md) - プロジェクト概要・セットアップ
+- [実運用ロードマップ（ミクロ欠陥×GNN-MultiTask）](実運用ロードマップ（ミクロ欠陥×GNN-MultiTask）) - 実運用を目指した開発計画
+
+---
+
+## 主なドキュメント
+
+| ドキュメント | 内容 |
+|--------------|------|
+| [QUICK_START](../QUICK_START.md) | 最小ステップでの実行方法 |
+| [USAGE_EXAMPLES](../USAGE_EXAMPLES.md) | OOD分割・Localization指標の使用例 |
+| [IMPLEMENTATION_GUIDE](../IMPLEMENTATION_GUIDE.md) | 実装の詳細設計 |
+
+---
+
+*Frontiers in Materials 2025 論文ベース*
